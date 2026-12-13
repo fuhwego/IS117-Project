@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B93FF"/>
+      <stop offset="15%" stop-color="#0A61E8"/>
+      <stop offset="85%" stop-color="#0054E3"/>
+      <stop offset="100%" stop-color="#003DB3"/>
+    </linearGradient>
+    <linearGradient id="bgGrid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAF3FF"/>
+      <stop offset="100%" stop-color="#D6E6FB"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="340" fill="url(#bgGrid)"/>
+  <!-- Outer XP Window -->
+  <rect x="24" y="20" width="472" height="300" rx="8" fill="#ECE9D8" stroke="#0054E3" stroke-width="3"/>
+  <path d="M24 28 Q24 20 32 20 L488 20 Q496 20 496 28 L496 54 L24 54 Z" fill="url(#tb)"/>
+  <text x="42" y="42" font-family="Trebuchet MS, Tahoma, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Agile Sprint Board: Portfolio Hub</text>
+  <!-- XP Window Buttons -->
+  <rect x="424" y="27" width="18" height="18" rx="3" fill="#2A72E8" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="428" y1="40" x2="438" y2="40" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="446" y="27" width="18" height="18" rx="3" fill="#2A72E8" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="450" y="31" width="10" height="10" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <rect x="468" y="27" width="18" height="18" rx="3" fill="#E04B30" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="472" y1="31" x2="482" y2="41" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="482" y1="31" x2="472" y2="41" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Inner White Canvas -->
+  <rect x="36" y="64" width="448" height="244" fill="#FFFFFF" stroke="#ACA899" stroke-width="1.5"/>
+  
+    <rect x="52" y="84" width="128" height="210" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+    <rect x="52" y="84" width="128" height="26" rx="3" fill="#0A61E8"/>
+    <text x="116" y="101" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Design &amp; Plan</text>
+    <rect x="62" y="120" width="108" height="44" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="70" y="138" font-family="Tahoma, sans-serif" font-size="10" font-weight="bold" fill="#1E293B">VLAN Subnetting</text>
+    <text x="70" y="154" font-family="Tahoma, sans-serif" font-size="9" fill="#475569">EVE-NG Spec</text>
+    <rect x="62" y="174" width="108" height="44" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="70" y="192" font-family="Tahoma, sans-serif" font-size="10" font-weight="bold" fill="#1E293B">RPG Combat Loop</text>
+    <text x="70" y="208" font-family="Tahoma, sans-serif" font-size="9" fill="#475569">Trello Sprint</text>
+
+    <rect x="196" y="84" width="128" height="210" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+    <rect x="196" y="84" width="128" height="26" rx="3" fill="#D97706"/>
+    <text x="260" y="101" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Build &amp; Hardening</text>
+    <rect x="206" y="120" width="108" height="44" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="214" y="138" font-family="Tahoma, sans-serif" font-size="10" font-weight="bold" fill="#1E293B">OSPF &amp; ACLs</text>
+    <text x="214" y="154" font-family="Tahoma, sans-serif" font-size="9" fill="#475569">Cisco IOS CLI</text>
+    <rect x="206" y="174" width="108" height="44" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="214" y="192" font-family="Tahoma, sans-serif" font-size="10" font-weight="bold" fill="#1E293B">Anti-Cheat Gate</text>
+    <text x="214" y="208" font-family="Tahoma, sans-serif" font-size="9" fill="#475569">Rate Limiters</text>
+
+    <rect x="340" y="84" width="128" height="210" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+    <rect x="340" y="84" width="128" height="26" rx="3" fill="#2D8322"/>
+    <text x="404" y="101" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Deployed</text>
+    <rect x="350" y="120" width="108" height="44" rx="3" fill="#ECFDF5" stroke="#86EFAC"/>
+    <text x="358" y="138" font-family="Tahoma, sans-serif" font-size="10" font-weight="bold" fill="#166534">RHEL SELinux</text>
+    <text x="358" y="154" font-family="Tahoma, sans-serif" font-size="9" fill="#166534">Bash Auditing</text>
+    <rect x="350" y="174" width="108" height="44" rx="3" fill="#ECFDF5" stroke="#86EFAC"/>
+    <text x="358" y="192" font-family="Tahoma, sans-serif" font-size="10" font-weight="bold" fill="#166534">Top 500 RPGs</text>
+    <text x="358" y="208" font-family="Tahoma, sans-serif" font-size="9" fill="#166534">Live Telemetry</text>
+    
+</svg>

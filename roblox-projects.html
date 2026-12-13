@@ -1,0 +1,252 @@
+<!-- DEVELOPER: Emmanuel Sanni, IS117-001, Fall 2026 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Roblox RPG Projects by Emmanuel Sanni: end-to-end RPG development, server-side anti-cheat rate limiting, Discord webhook telemetry, game design, and animations.">
+    <title>Roblox Projects | Emmanuel Sanni: Personal Digital Portfolio</title>
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Custom Windows XP Theme Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+    <!-- Site Header & Shared Bootstrap Navigation Bar -->
+    <header class="xp-site-header">
+        <!-- Top XP Luna Window Bar (Displayed in Option A: Explorer Toolbar) -->
+        <div class="xp-top-titlebar">
+            <div class="container d-flex align-items-center justify-content-between">
+                <a href="index.html" class="xp-brand-link" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni: Personal Digital Portfolio</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Student • New Jersey Institute of Technology</span>
+                    </span>
+                </a>
+                <div class="xp-win-controls" aria-hidden="true">
+                    <span class="xp-ctrl">_</span>
+                    <span class="xp-ctrl">&#9633;</span>
+                    <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Responsive Navigation Bar with 2-Tier Dropdown -->
+        <nav class="navbar navbar-expand-md xp-navbar" aria-label="Main site navigation">
+            <div class="container">
+                <!-- Inline Brand Logo (Displayed in Option B: Unified Luna Bar; returns to Home) -->
+                <a href="index.html" class="navbar-brand-inline" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Portfolio</span>
+                    </span>
+                </a>
+
+                <!-- Mobile Responsive Hamburger Button (Bootstrap automatic collapse) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#xpMainNav" aria-controls="xpMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="xpMainNav">
+                    <ul class="navbar-nav ms-auto me-md-auto mb-2 mb-md-0 align-items-md-center">
+                        <li class="nav-item">
+                            <a class="nav-link xp-home-btn" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Me</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="portfolio.html" id="portfolioDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Portfolio
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="portfolioDropdown">
+                                <li><a class="dropdown-item" href="portfolio.html">Portfolio Hub</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="network-labs.html">Network Labs</a></li>
+                                <li><a class="dropdown-item active" href="roblox-projects.html">Roblox Projects</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="experience.html">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Page Content -->
+    <main class="container">
+        <!-- XP Explorer Address Bar -->
+        <div class="xp-address-bar" aria-label="Breadcrumb">
+            <span class="xp-address-label">Address:</span>
+            <span class="xp-address-path"><a href="index.html">Home</a> &raquo; <a href="portfolio.html">Portfolio</a> &raquo; Roblox Projects</span>
+        </div>
+
+        <div class="row g-4">
+            <!-- Left 8-Column Main Content Window -->
+            <section class="col-lg-8">
+                <div class="xp-window">
+                    <div class="xp-window-bar">
+                        <h1 class="xp-window-title">Roblox Projects: RPG Architecture, Anti-Cheat &amp; Animations</h1>
+                        <div class="xp-win-controls" aria-hidden="true">
+                            <span class="xp-ctrl">_</span>
+                            <span class="xp-ctrl">&#9633;</span>
+                            <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                        </div>
+                    </div>
+                    <div class="xp-window-body">
+                        <!-- Main Block with CSS-Floated Architecture Diagram -->
+                        <div class="xp-pane xp-float-container mb-3">
+                            <h2 class="h4">End-to-End RPG Engineering &amp; Anti-Cheat Systems</h2>
+                            <img src="images/roblox-architecture.svg" alt="Retro Windows XP system diagram showing Roblox RPG client animations and UI sending packets through a server-side anti-cheat rate limiter to Discord webhook exploit alerts" class="img-fluid xp-float-img">
+                            <p>From January 2020 through July 2026, I worked independently on multiple RPG projects on the Roblox platform, seeing titles through end to end across backend anti-cheat engineering, game design, core Luau programming, and character animations. Shipping timely updates in Agile sprints via Trello, these projects scaled into the <strong>top 500 active experiences</strong> on Roblox and generated over <strong>$100,000 in platform revenue</strong> while serving thousands of concurrent players.</p>
+                            <p class="mb-0">Building live multiplayer RPGs taught me practical distributed systems principles under real-world pressure: never trusting client input, eliminating memory leaks before server uptime degrades, and pairing responsive combat animations with deterministic server-side validation.</p>
+                        </div>
+
+                        <!-- Secondary Block: Technical Deliverables List -->
+                        <div class="xp-pane mb-3">
+                            <h2 class="h4">Key Engineering &amp; Creative Contributions</h2>
+                            <ul class="mb-0">
+                                <li><strong>Backend Anti-Cheat &amp; Rate Limiting:</strong> Implemented server-authoritative RemoteEvent handlers with custom rate-limiting algorithms to validate incoming packet parameters and block unauthorized memory tampering.</li>
+                                <li><strong>Real-Time Discord Webhook Telemetry:</strong> Built HTTP webhook integrations streaming server diagnostics, anomaly flags, and player event logs directly to Discord channels for rapid exploit detection.</li>
+                                <li><strong>Performance &amp; Memory Optimization:</strong> Refactored client-server Lua/Luau scripts to eliminate memory leaks and lower server-side CPU utilization across sessions with thousands of concurrent users.</li>
+                                <li><strong>Full-Cycle RPG Design &amp; Animations:</strong> Designed core progression loops, combat mechanics, modular player profile persistence, custom UI controllers, and gameplay animations to deliver polished releases from prototype to launch.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Dual Detail Blocks -->
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="xp-detail-card">
+                                    <h3>Security &amp; Backend</h3>
+                                    <ul class="mb-0 small">
+                                        <li>Server-side packet &amp; sanity validation</li>
+                                        <li>Per-player RemoteEvent rate limiters</li>
+                                        <li>Discord HTTP webhook exploit alerts</li>
+                                        <li>Safe player profile data persistence</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="xp-detail-card">
+                                    <h3>Design, Code &amp; Production</h3>
+                                    <ul class="mb-0 small">
+                                        <li>Modular Luau client-server frameworks</li>
+                                        <li>Custom RPG combat &amp; character animations</li>
+                                        <li>Agile sprint tracking via Trello</li>
+                                        <li>End-to-end live ops &amp; hotfix releases</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right 4-Column XP Explorer Sidebar -->
+            <aside class="col-lg-4">
+                <div class="xp-sidebar-shell">
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Impact Metrics</div>
+                        <div class="xp-task-body">
+                            <ul>
+                                <li><strong>Ranking:</strong> Top 500 active Roblox experiences</li>
+                                <li><strong>Revenue:</strong> $100K+ generated across releases</li>
+                                <li><strong>Scale:</strong> Thousands of concurrent players</li>
+                                <li><strong>Timeline:</strong> Jan 2020 - Jul 2026</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Core Technologies</div>
+                        <div class="xp-task-body">
+                            <span class="xp-badge">Luau / Lua</span>
+                            <span class="xp-badge">RemoteEvents</span>
+                            <span class="xp-badge">HTTP Webhooks</span>
+                            <span class="xp-badge">Anti-Cheat</span>
+                            <span class="xp-badge">Animations</span>
+                            <span class="xp-badge">Trello Agile</span>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Explore More</div>
+                        <div class="xp-task-body">
+                            <div class="d-grid gap-2">
+                                <a href="network-labs.html" class="btn btn-xp-primary">View IT &amp; Network Labs</a>
+                                <a href="portfolio.html" class="btn btn-xp">&laquo; Back to Portfolio Hub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Full-Width Windows XP Taskbar Footer -->
+    <footer class="xp-taskbar-footer mt-auto">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div class="text-center text-md-start">
+                <span>&copy; 2026 Emmanuel Sanni. All Rights Reserved.</span>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#termsModal" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Service</a>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#privacyModal" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy Statement</a>
+            </div>
+            <div class="xp-systray">
+                IS 117-001 • Fall 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- XP Dialog Modal: Terms of Service -->
+    <div class="modal fade xp-modal" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="termsModalLabel">Terms of Service: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This digital portfolio website is created and maintained by Emmanuel Sanni for academic and professional presentation purposes as part of IS 117 at the New Jersey Institute of Technology (NJIT).</p>
+                    <p class="mb-0">All original text, project write-ups, and custom graphics on this site are owned by Emmanuel Sanni. You may view and reference this material for recruiting, networking, or educational evaluation, but commercial redistribution without written permission is prohibited.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- XP Dialog Modal: Privacy Statement -->
+    <div class="modal fade xp-modal" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="privacyModalLabel">Privacy Statement: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This static portfolio website hosted on GitHub Pages does not use tracking cookies, third-party analytics scripts, or advertising trackers.</p>
+                    <p class="mb-0">The Contact Form on the Contact page is provided as a front-end demonstration and does not store or transmit submitted personal data to a database. To reach Emmanuel Sanni directly, please use the email address or LinkedIn link listed on the Contact page.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>

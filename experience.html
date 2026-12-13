@@ -1,0 +1,261 @@
+<!-- DEVELOPER: Emmanuel Sanni, IS117-001, Fall 2026 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional experience, education at NJIT and HCCC, active certifications (CCNA, RHCSA, AWS), and technical skills of Emmanuel Sanni.">
+    <title>Professional Experience | Emmanuel Sanni: Personal Digital Portfolio</title>
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Custom Windows XP Theme Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+    <!-- Site Header & Shared Bootstrap Navigation Bar -->
+    <header class="xp-site-header">
+        <!-- Top XP Luna Window Bar (Displayed in Option A: Explorer Toolbar) -->
+        <div class="xp-top-titlebar">
+            <div class="container d-flex align-items-center justify-content-between">
+                <a href="index.html" class="xp-brand-link" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni: Personal Digital Portfolio</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Student • New Jersey Institute of Technology</span>
+                    </span>
+                </a>
+                <div class="xp-win-controls" aria-hidden="true">
+                    <span class="xp-ctrl">_</span>
+                    <span class="xp-ctrl">&#9633;</span>
+                    <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Responsive Navigation Bar with 2-Tier Dropdown -->
+        <nav class="navbar navbar-expand-md xp-navbar" aria-label="Main site navigation">
+            <div class="container">
+                <!-- Inline Brand Logo (Displayed in Option B: Unified Luna Bar; returns to Home) -->
+                <a href="index.html" class="navbar-brand-inline" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Portfolio</span>
+                    </span>
+                </a>
+
+                <!-- Mobile Responsive Hamburger Button (Bootstrap automatic collapse) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#xpMainNav" aria-controls="xpMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="xpMainNav">
+                    <ul class="navbar-nav ms-auto me-md-auto mb-2 mb-md-0 align-items-md-center">
+                        <li class="nav-item">
+                            <a class="nav-link xp-home-btn" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Me</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="portfolio.html" id="portfolioDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Portfolio
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="portfolioDropdown">
+                                <li><a class="dropdown-item" href="portfolio.html">Portfolio Hub</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="network-labs.html">Network Labs</a></li>
+                                <li><a class="dropdown-item" href="roblox-projects.html">Roblox Projects</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="experience.html" aria-current="page">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Page Content -->
+    <main class="container">
+        <!-- XP Explorer Address Bar -->
+        <div class="xp-address-bar" aria-label="Breadcrumb">
+            <span class="xp-address-label">Address:</span>
+            <span class="xp-address-path"><a href="index.html">Home</a> &raquo; Experience &amp; Skills</span>
+        </div>
+
+        <div class="row g-4">
+            <!-- Left 8-Column Main Content Window -->
+            <section class="col-lg-8">
+                <div class="xp-window">
+                    <div class="xp-window-bar">
+                        <h1 class="xp-window-title">Professional Experience: Education, Roles &amp; Technical Skills</h1>
+                        <div class="xp-win-controls" aria-hidden="true">
+                            <span class="xp-ctrl">_</span>
+                            <span class="xp-ctrl">&#9633;</span>
+                            <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                        </div>
+                    </div>
+                    <div class="xp-window-body">
+                        <!-- Main Block with CSS-Floated Credentials Diagram -->
+                        <div class="xp-pane xp-float-container mb-3">
+                            <h2 class="h4">Education &amp; Certification Roadmap</h2>
+                            <img src="images/experience-certs.svg" alt="Retro Windows XP system properties graphic summarizing NJIT BS IT degree, HCCC Magna Cum Laude degree, and CCNA, RHCSA, and AWS certifications" class="img-fluid xp-float-img">
+                            <p>My academic and professional track combines formal computer science and networking foundations with real-world instruction and production software engineering. I am currently pursuing a <strong>Bachelor of Science in Information Technology (Concentration: Networking &amp; Security)</strong> at the New Jersey Institute of Technology (Expected May 2027) after graduating <strong>Magna Cum Laude</strong> with an Associate of Science in Computer Science from Hudson County Community College in May 2024.</p>
+                            <p class="mb-0">To complement my degree coursework in Computer Systems &amp; Networks, System Administration, Operating Systems, Database Design, and Internet Applications, I am actively preparing for three industry certifications targeted for January 2027: <strong>Cisco CCNA (200-301)</strong>, <strong>Red Hat RHCSA (EX200)</strong>, and <strong>AWS Solutions Architect - Associate (SAA-C03)</strong>.</p>
+                        </div>
+
+                        <!-- Work Experience Block -->
+                        <div class="xp-pane mb-3">
+                            <h2 class="h4">Work Experience</h2>
+
+                            <h3 class="h5 mt-3 mb-1">STEM Educator, Orange Public Schools <small class="text-muted">(Orange, NJ | Sep. 2025 - Jun. 2026)</small></h3>
+                            <ul>
+                                <li>Taught computational logic and algorithmic thinking to K-2 students using Scratch, introducing sequencing, loops, and event-driven actions.</li>
+                                <li>Instructed 5th-7th grade students in programming principles and game design using Python, JavaScript, and Lua across interactive web and collaborative game development projects.</li>
+                                <li>Coached a grades 5-7 robotics team in hardware assembly and modular programming, guiding them to <strong>3rd place</strong> in a competitive robotics tournament.</li>
+                            </ul>
+
+                            <h3 class="h5 mt-3 mb-1">Roblox Game Developer, Independent <small class="text-muted">(Jan. 2020 - Jul. 2026)</small></h3>
+                            <ul class="mb-0">
+                                <li>Delivered end-to-end RPG projects in Agile sprints via Trello, scaling experiences into the top 500 active titles on the platform with over $100K in revenue.</li>
+                                <li>Implemented client-server RemoteEvents with custom rate-limiting algorithms to validate incoming packet parameters and mitigate memory tampering.</li>
+                                <li>Built HTTP webhook integrations streaming server diagnostics and player event logs to Discord for real-time exploit detection.</li>
+                                <li>Refactored client-server Lua scripts to eliminate memory leaks and optimize server-side CPU utilization for thousands of concurrent users.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Dual Technical Skills Blocks -->
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="xp-detail-card">
+                                    <h3>Networking, OS &amp; Cloud</h3>
+                                    <ul class="mb-0 small">
+                                        <li><strong>Networking:</strong> TCP/IP, VLANs, Subnetting, OSPF, ACLs, NAT, VPNs, AAA, CIA Triad</li>
+                                        <li><strong>OS &amp; Admin:</strong> RHEL, Ubuntu Server, Cisco IOS, Linux CLI/Bash, LVM</li>
+                                        <li><strong>Cloud &amp; VMs:</strong> AWS Core Services, VirtualBox, VMware Pro, KVM</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="xp-detail-card">
+                                    <h3>Scripting, Data &amp; Hardware</h3>
+                                    <ul class="mb-0 small">
+                                        <li><strong>Code &amp; Data:</strong> Bash, Python, Lua/Luau, JavaScript, SQL (MySQL, PostgreSQL), Git</li>
+                                        <li><strong>Hardware:</strong> Switches, Routers, Server Racks, Patch Panels, Cabling</li>
+                                        <li><strong>Diagnostics:</strong> Wireshark, <code>traceroute</code>, <code>ss</code></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right 4-Column XP Explorer Sidebar -->
+            <aside class="col-lg-4">
+                <div class="xp-sidebar-shell">
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Certifications (In Progress)</div>
+                        <div class="xp-task-body">
+                            <ul>
+                                <li><strong>Cisco CCNA (200-301)</strong><br><small>Expected Jan 2027</small></li>
+                                <li><strong>Red Hat RHCSA (EX200)</strong><br><small>Expected Jan 2027</small></li>
+                                <li><strong>AWS SAA-C03</strong><br><small>Expected Jan 2027</small></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Relevant NJIT Coursework</div>
+                        <div class="xp-task-body">
+                            <ul>
+                                <li>Computer Systems &amp; Networks</li>
+                                <li>Intro to System Administration</li>
+                                <li>Principles of Operating Systems</li>
+                                <li>Database System Design &amp; Management</li>
+                                <li>Programming Language Concepts</li>
+                                <li>Internet Applications</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Let's Connect</div>
+                        <div class="xp-task-body">
+                            <p class="mb-3">Looking for an IT, Networking, or Systems Administration intern or junior engineer?</p>
+                            <div class="d-grid gap-2">
+                                <a href="contact.html" class="btn btn-xp-green">Contact Me</a>
+                                <a href="https://www.linkedin.com/in/emmanuelsanni/" target="_blank" rel="noopener noreferrer" class="btn btn-xp">LinkedIn Profile &nearr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Full-Width Windows XP Taskbar Footer -->
+    <footer class="xp-taskbar-footer mt-auto">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div class="text-center text-md-start">
+                <span>&copy; 2026 Emmanuel Sanni. All Rights Reserved.</span>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#termsModal" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Service</a>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#privacyModal" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy Statement</a>
+            </div>
+            <div class="xp-systray">
+                IS 117-001 • Fall 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- XP Dialog Modal: Terms of Service -->
+    <div class="modal fade xp-modal" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="termsModalLabel">Terms of Service: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This digital portfolio website is created and maintained by Emmanuel Sanni for academic and professional presentation purposes as part of IS 117 at the New Jersey Institute of Technology (NJIT).</p>
+                    <p class="mb-0">All original text, project write-ups, and custom graphics on this site are owned by Emmanuel Sanni. You may view and reference this material for recruiting, networking, or educational evaluation, but commercial redistribution without written permission is prohibited.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- XP Dialog Modal: Privacy Statement -->
+    <div class="modal fade xp-modal" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="privacyModalLabel">Privacy Statement: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This static portfolio website hosted on GitHub Pages does not use tracking cookies, third-party analytics scripts, or advertising trackers.</p>
+                    <p class="mb-0">The Contact Form on the Contact page is provided as a front-end demonstration and does not store or transmit submitted personal data to a database. To reach Emmanuel Sanni directly, please use the email address or LinkedIn link listed on the Contact page.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>

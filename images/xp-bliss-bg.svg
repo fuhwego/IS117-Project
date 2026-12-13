@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E6FD9"/>
+      <stop offset="38%" stop-color="#4FA0F5"/>
+      <stop offset="72%" stop-color="#9BD4FF"/>
+      <stop offset="100%" stop-color="#DDF2FF"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="78%" cy="18%" r="22%">
+      <stop offset="0%" stop-color="#FFFCE0" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#FFE999" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#79C938"/>
+      <stop offset="100%" stop-color="#48931E"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8BDD42"/>
+      <stop offset="55%" stop-color="#5EB224"/>
+      <stop offset="100%" stop-color="#3E8215"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9AE84B"/>
+      <stop offset="50%" stop-color="#69BF27"/>
+      <stop offset="100%" stop-color="#458D17"/>
+    </linearGradient>
+    <style>
+      .cloud-slow { animation: driftRight 75s linear infinite; }
+      .cloud-med  { animation: driftRight 52s linear infinite; }
+      .cloud-fast { animation: driftRight 38s linear infinite; }
+      @keyframes driftRight {
+        0%   { transform: translateX(-260px); }
+        100% { transform: translateX(1860px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cloud-slow, .cloud-med, .cloud-fast { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="900" fill="url(#skyGrad)"/>
+  <rect width="1600" height="900" fill="url(#sunGlow)"/>
+
+  <!-- Soft Cartoon Drifting Clouds -->
+  <g class="cloud-slow" opacity="0.92">
+    <g transform="translate(80, 120)">
+      <ellipse cx="90" cy="48" rx="88" ry="30" fill="#FFFFFF"/>
+      <ellipse cx="60" cy="30" rx="46" ry="30" fill="#FFFFFF"/>
+      <ellipse cx="115" cy="24" rx="54" ry="34" fill="#FFFFFF"/>
+      <ellipse cx="160" cy="40" rx="40" ry="24" fill="#F2F8FF"/>
+    </g>
+  </g>
+
+  <g class="cloud-med" opacity="0.88">
+    <g transform="translate(520, 210)">
+      <ellipse cx="110" cy="52" rx="105" ry="32" fill="#FFFFFF"/>
+      <ellipse cx="70" cy="32" rx="52" ry="32" fill="#FFFFFF"/>
+      <ellipse cx="135" cy="26" rx="60" ry="36" fill="#FFFFFF"/>
+      <ellipse cx="190" cy="44" rx="44" ry="24" fill="#EEF7FF"/>
+    </g>
+  </g>
+
+  <g class="cloud-fast" opacity="0.82">
+    <g transform="translate(1050, 110)">
+      <ellipse cx="75" cy="40" rx="70" ry="22" fill="#FFFFFF"/>
+      <ellipse cx="52" cy="24" rx="36" ry="24" fill="#FFFFFF"/>
+      <ellipse cx="96" cy="22" rx="42" ry="26" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- Static ambient clouds for immediate framing -->
+  <g opacity="0.85">
+    <ellipse cx="320" cy="175" rx="95" ry="28" fill="#FFFFFF"/>
+    <ellipse cx="290" cy="158" rx="48" ry="28" fill="#FFFFFF"/>
+    <ellipse cx="350" cy="154" rx="54" ry="32" fill="#FFFFFF"/>
+
+    <ellipse cx="1180" cy="240" rx="115" ry="30" fill="#FFFFFF"/>
+    <ellipse cx="1140" cy="222" rx="56" ry="32" fill="#FFFFFF"/>
+    <ellipse cx="1215" cy="218" rx="64" ry="35" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Distant Rolling Hills -->
+  <path d="M0 570 Q340 465 760 540 T1600 505 L1600 900 L0 900 Z" fill="url(#hillBack)"/>
+
+  <!-- Mid Rolling Hill (Classic Bliss curve) -->
+  <path d="M0 635 Q430 480 940 595 T1600 575 L1600 900 L0 900 Z" fill="url(#hillMid)"/>
+
+  <!-- Sunlit Contour Highlight -->
+  <path d="M180 568 Q480 510 830 582 Q520 538 180 568 Z" fill="#C4F57A" opacity="0.45"/>
+
+  <!-- Foreground Hill -->
+  <path d="M0 735 Q560 615 1120 705 T1600 660 L1600 900 L0 900 Z" fill="url(#hillFront)"/>
+  <path d="M680 685 Q1020 650 1440 692 Q1050 676 680 685 Z" fill="#C9F784" opacity="0.38"/>
+</svg>

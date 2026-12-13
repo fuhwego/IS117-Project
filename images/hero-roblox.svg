@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B93FF"/>
+      <stop offset="15%" stop-color="#0A61E8"/>
+      <stop offset="85%" stop-color="#0054E3"/>
+      <stop offset="100%" stop-color="#003DB3"/>
+    </linearGradient>
+    <linearGradient id="bgGrid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAF3FF"/>
+      <stop offset="100%" stop-color="#D6E6FB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#bgGrid)"/>
+  <!-- Outer XP Window -->
+  <rect x="24" y="20" width="752" height="400" rx="8" fill="#ECE9D8" stroke="#0054E3" stroke-width="3"/>
+  <path d="M24 28 Q24 20 32 20 L768 20 Q776 20 776 28 L776 54 L24 54 Z" fill="url(#tb)"/>
+  <text x="42" y="42" font-family="Trebuchet MS, Tahoma, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Roblox Studio Systems Monitor: RPG Anti-Cheat &amp; Backend Replication</text>
+  <!-- XP Window Buttons -->
+  <rect x="704" y="27" width="18" height="18" rx="3" fill="#2A72E8" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="708" y1="40" x2="718" y2="40" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="726" y="27" width="18" height="18" rx="3" fill="#2A72E8" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="730" y="31" width="10" height="10" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <rect x="748" y="27" width="18" height="18" rx="3" fill="#E04B30" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="752" y1="31" x2="762" y2="41" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="762" y1="31" x2="752" y2="41" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Inner White Canvas -->
+  <rect x="36" y="64" width="728" height="344" fill="#FFFFFF" stroke="#ACA899" stroke-width="1.5"/>
+  
+    <!-- Client Box -->
+    <rect x="66" y="102" width="176" height="150" rx="6" fill="#F3F7FD" stroke="#316AC5" stroke-width="2"/>
+    <rect x="66" y="102" width="176" height="28" rx="4" fill="#316AC5"/>
+    <text x="154" y="121" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">RPG Game Client</text>
+    <text x="82" y="152" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Custom UI &amp; HUD</text>
+    <text x="82" y="176" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Combat Animations</text>
+    <text x="82" y="200" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- RemoteEvent Packets</text>
+    <text x="82" y="224" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- 1,000+ Concurrent</text>
+
+    <!-- Arrow 1 -->
+    <line x1="242" y1="176" x2="306" y2="176" stroke="#2D8322" stroke-width="3.5"/>
+    <polygon points="306,169 320,176 306,183" fill="#2D8322"/>
+
+    <!-- Server Anti-Cheat Shield -->
+    <rect x="322" y="92" width="196" height="170" rx="6" fill="#FFFDF5" stroke="#D97706" stroke-width="2.2"/>
+    <rect x="322" y="92" width="196" height="28" rx="4" fill="#D97706"/>
+    <text x="420" y="111" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">Server Anti-Cheat Gate</text>
+    <text x="338" y="144" font-family="Tahoma, sans-serif" font-size="12" font-weight="bold" fill="#1A1A1A">Rate-Limiting Engine</text>
+    <text x="338" y="168" font-family="Tahoma, sans-serif" font-size="12" fill="#333333">- Packet Type Validation</text>
+    <text x="338" y="192" font-family="Tahoma, sans-serif" font-size="12" fill="#333333">- Memory Tamper Guards</text>
+    <text x="338" y="216" font-family="Tahoma, sans-serif" font-size="12" fill="#333333">- Profile Persistence</text>
+    <text x="338" y="240" font-family="Tahoma, sans-serif" font-size="12" fill="#2D8322" font-weight="bold">- CPU &amp; Leak Optimized</text>
+
+    <!-- Arrow 2 -->
+    <line x1="518" y1="176" x2="574" y2="176" stroke="#0054E3" stroke-width="3.5"/>
+    <polygon points="574,169 588,176 574,183" fill="#0054E3"/>
+
+    <!-- Discord Telemetry -->
+    <rect x="590" y="102" width="148" height="150" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+    <rect x="590" y="102" width="148" height="28" rx="4" fill="#4F46E5"/>
+    <text x="664" y="121" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">Discord Webhooks</text>
+    <text x="604" y="154" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Real-Time Logs</text>
+    <text x="604" y="178" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Exploit Alerts</text>
+    <text x="604" y="202" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Server Health</text>
+    <text x="604" y="226" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Trello Agile Ops</text>
+
+    <!-- Bottom Metrics Strip -->
+    <rect x="66" y="290" width="672" height="72" rx="5" fill="#ECE9D8" stroke="#ACA899" stroke-width="1.5"/>
+    <text x="178" y="320" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="bold" fill="#0054E3">Top 500</text>
+    <text x="178" y="344" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="12" fill="#333333">Active Roblox Experiences</text>
+    <line x1="290" y1="302" x2="290" y2="350" stroke="#ACA899" stroke-width="1.5"/>
+    <text x="402" y="320" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="bold" fill="#2D8322">$100K+</text>
+    <text x="402" y="344" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="12" fill="#333333">Platform Revenue Generated</text>
+    <line x1="514" y1="302" x2="514" y2="350" stroke="#ACA899" stroke-width="1.5"/>
+    <text x="626" y="320" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="bold" fill="#B45309">End-to-End</text>
+    <text x="626" y="344" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="12" fill="#333333">RPG Design, Code &amp; Animations</text>
+    
+</svg>

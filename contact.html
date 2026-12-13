@@ -1,0 +1,283 @@
+<!-- DEVELOPER: Emmanuel Sanni, IS117-001, Fall 2026 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Emmanuel Sanni via the portfolio inquiry form, email, LinkedIn, or GitHub.">
+    <title>Contact Me & Connect | Emmanuel Sanni: Personal Digital Portfolio</title>
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Custom Windows XP Theme Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+    <!-- Site Header & Shared Bootstrap Navigation Bar -->
+    <header class="xp-site-header">
+        <!-- Top XP Luna Window Bar (Displayed in Option A: Explorer Toolbar) -->
+        <div class="xp-top-titlebar">
+            <div class="container d-flex align-items-center justify-content-between">
+                <a href="index.html" class="xp-brand-link" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni: Personal Digital Portfolio</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Student • New Jersey Institute of Technology</span>
+                    </span>
+                </a>
+                <div class="xp-win-controls" aria-hidden="true">
+                    <span class="xp-ctrl">_</span>
+                    <span class="xp-ctrl">&#9633;</span>
+                    <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Responsive Navigation Bar with 2-Tier Dropdown -->
+        <nav class="navbar navbar-expand-md xp-navbar" aria-label="Main site navigation">
+            <div class="container">
+                <!-- Inline Brand Logo (Displayed in Option B: Unified Luna Bar; returns to Home) -->
+                <a href="index.html" class="navbar-brand-inline" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Portfolio</span>
+                    </span>
+                </a>
+
+                <!-- Mobile Responsive Hamburger Button (Bootstrap automatic collapse) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#xpMainNav" aria-controls="xpMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="xpMainNav">
+                    <ul class="navbar-nav ms-auto me-md-auto mb-2 mb-md-0 align-items-md-center">
+                        <li class="nav-item">
+                            <a class="nav-link xp-home-btn" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Me</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="portfolio.html" id="portfolioDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Portfolio
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="portfolioDropdown">
+                                <li><a class="dropdown-item" href="portfolio.html">Portfolio Hub</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="network-labs.html">Network Labs</a></li>
+                                <li><a class="dropdown-item" href="roblox-projects.html">Roblox Projects</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="experience.html">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html" aria-current="page">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Page Content -->
+    <main class="container">
+        <!-- Template 3: Contact Page Intro Window -->
+        <section class="xp-window mb-4" aria-label="Contact Introduction">
+            <div class="xp-window-bar">
+                <h1 class="xp-window-title">Contact Me &amp; Connect: Outlook Express Style</h1>
+                <div class="xp-win-controls" aria-hidden="true">
+                    <span class="xp-ctrl">_</span>
+                    <span class="xp-ctrl">&#9633;</span>
+                    <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                </div>
+            </div>
+            <div class="xp-window-body">
+                <div class="xp-pane">
+                    <p class="mb-1">Let's connect. Whether you are a recruiter looking for a dedicated IT and network engineering student, a hiring manager exploring systems administration talent, or a fellow technologist seeking to expand your network, I would love to hear from you. Please fill out the contact form below and I will respond promptly, or reach out directly via LinkedIn, GitHub, or email.</p>
+                    <p class="small text-muted mb-0"><em>* Indicates required form field</em></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4 / 8 Split: Professional Links & Direct Info on Left, Bootstrap Form on Right -->
+        <div class="row g-4">
+            <aside class="col-lg-4">
+                <div class="xp-sidebar-shell">
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Professional Links</div>
+                        <div class="xp-task-body">
+                            <p class="mb-3">Connect directly through my professional profiles (opens in a new tab):</p>
+                            <div class="d-grid gap-2 mb-3">
+                                <a href="https://www.linkedin.com/in/emmanuelsanni/" target="_blank" rel="noopener noreferrer" class="btn btn-xp-primary">LinkedIn Profile &nearr;</a>
+                                <a href="https://github.com/fuhwego" target="_blank" rel="noopener noreferrer" class="btn btn-xp">GitHub Portfolio &nearr;</a>
+                                <a href="https://github.com/fuhwego/IS117-Project" target="_blank" rel="noopener noreferrer" class="btn btn-xp">IS 117 Project Repo &nearr;</a>
+                            </div>
+                            <p class="mb-1"><strong>Location:</strong> Newark, NJ (NY Metro Area)</p>
+                            <p class="mb-0"><strong>Expected Response:</strong> Within 24-48 business hours</p>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Direct Contact &amp; Availability</div>
+                        <div class="xp-task-body">
+                            <ul>
+                                <li><strong>Email:</strong> <a href="mailto:eos@njit.edu">eos@njit.edu</a></li>
+                                <li><strong>Phone:</strong> <a href="tel:+15513495056">(551) 349-5056</a></li>
+                                <li><strong>Education:</strong> NJIT, B.S. Information Technology (May 2027)</li>
+                                <li><strong>Status:</strong> Open to Networking, Cloud &amp; Systems Administration internships and full-time roles</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="col-lg-8">
+                <div class="xp-window">
+                    <div class="xp-window-bar">
+                        <h2 class="xp-window-title">New Message: Contact Form</h2>
+                        <div class="xp-win-controls" aria-hidden="true">
+                            <span class="xp-ctrl">_</span>
+                            <span class="xp-ctrl">&#9633;</span>
+                            <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                        </div>
+                    </div>
+                    <div class="xp-window-body">
+                        <div class="xp-pane">
+                            <form id="xpContactForm" class="xp-form" action="#" method="post">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First Name *</label>
+                                        <input type="text" class="form-control" id="firstName" name="firstName" placeholder="Enter your first name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last Name *</label>
+                                        <input type="text" class="form-control" id="lastName" name="lastName" placeholder="Enter your last name" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="emailAddress" class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" id="emailAddress" name="emailAddress" placeholder="name@example.com" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="inquiryType" class="form-label">Inquiry Type / Subject *</label>
+                                        <select class="form-select" id="inquiryType" name="inquiryType" required>
+                                            <option value="" selected disabled>Select an inquiry type...</option>
+                                            <option value="Internship / Job Opportunity">Internship / Job Opportunity</option>
+                                            <option value="Networking / Cloud Collaboration">Networking / Cloud Collaboration</option>
+                                            <option value="Roblox / Game Systems Project">Roblox / Game Systems Project</option>
+                                            <option value="General Networking">General Networking</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="organization" class="form-label">Organization / Company (Optional)</label>
+                                        <input type="text" class="form-control" id="organization" name="organization" placeholder="Company, recruiter agency, or school">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Message *</label>
+                                        <textarea class="form-control" id="message" name="message" rows="5" placeholder="Write your message or inquiry details here..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="sendCopy" name="sendCopy">
+                                            <label class="form-check-label" for="sendCopy">
+                                                Send a confirmation copy to my email address
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 d-flex flex-wrap justify-content-between align-items-center gap-2 pt-2">
+                                        <button type="reset" class="btn btn-xp">Clear Form</button>
+                                        <button type="submit" class="btn btn-xp-green">Submit Message</button>
+                                    </div>
+                                </div>
+
+                                <div id="formFeedback" class="xp-status-alert d-none" role="status" tabindex="-1"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Full-Width Windows XP Taskbar Footer -->
+    <footer class="xp-taskbar-footer mt-auto">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div class="text-center text-md-start">
+                <span>&copy; 2026 Emmanuel Sanni. All Rights Reserved.</span>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#termsModal" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Service</a>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#privacyModal" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy Statement</a>
+            </div>
+            <div class="xp-systray">
+                IS 117-001 • Fall 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- XP Dialog Modal: Terms of Service -->
+    <div class="modal fade xp-modal" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="termsModalLabel">Terms of Service: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This digital portfolio website is created and maintained by Emmanuel Sanni for academic and professional presentation purposes as part of IS 117 at the New Jersey Institute of Technology (NJIT).</p>
+                    <p class="mb-0">All original text, project write-ups, and custom graphics on this site are owned by Emmanuel Sanni. You may view and reference this material for recruiting, networking, or educational evaluation, but commercial redistribution without written permission is prohibited.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- XP Dialog Modal: Privacy Statement -->
+    <div class="modal fade xp-modal" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="privacyModalLabel">Privacy Statement: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This static portfolio website hosted on GitHub Pages does not use tracking cookies, third-party analytics scripts, or advertising trackers.</p>
+                    <p class="mb-0">The Contact Form on the Contact page is provided as a front-end demonstration and does not store or transmit submitted personal data to a database. To reach Emmanuel Sanni directly, please use the email address or LinkedIn link listed on the Contact page.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script>
+        // Front-end confirmation feedback for the IS 117 Contact Form (no backend required)
+        (function () {
+            const form = document.getElementById("xpContactForm");
+            const feedback = document.getElementById("formFeedback");
+            if (!form || !feedback) return;
+
+            form.addEventListener("submit", function (event) {
+                event.preventDefault();
+                const firstName = document.getElementById("firstName").value.trim() || "Visitor";
+                const inquiry = document.getElementById("inquiryType").value || "General Inquiry";
+                feedback.classList.remove("d-none");
+                feedback.innerHTML = "<strong>Message Ready (Demo Mode):</strong> Thank you, " + firstName +
+                    "! Your <em>" + inquiry + "</em> inquiry has been validated. Because this portfolio is hosted as a static GitHub Pages site, please email <a href=\"mailto:eos@njit.edu\">eos@njit.edu</a> or connect on LinkedIn for immediate follow-up.";
+                feedback.focus();
+            });
+
+            form.addEventListener("reset", function () {
+                feedback.classList.add("d-none");
+                feedback.textContent = "";
+            });
+        })();
+    </script>
+</body>
+</html>

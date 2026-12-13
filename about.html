@@ -1,0 +1,253 @@
+<!-- DEVELOPER: Emmanuel Sanni, IS117-001, Fall 2026 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Emmanuel Sanni: NJIT Information Technology student, former Orange Public Schools STEM educator, and aspiring network engineer.">
+    <title>About Me | Emmanuel Sanni: Personal Digital Portfolio</title>
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Custom Windows XP Theme Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+    <!-- Site Header & Shared Bootstrap Navigation Bar -->
+    <header class="xp-site-header">
+        <!-- Top XP Luna Window Bar (Displayed in Option A: Explorer Toolbar) -->
+        <div class="xp-top-titlebar">
+            <div class="container d-flex align-items-center justify-content-between">
+                <a href="index.html" class="xp-brand-link" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni: Personal Digital Portfolio</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Student • New Jersey Institute of Technology</span>
+                    </span>
+                </a>
+                <div class="xp-win-controls" aria-hidden="true">
+                    <span class="xp-ctrl">_</span>
+                    <span class="xp-ctrl">&#9633;</span>
+                    <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Responsive Navigation Bar with 2-Tier Dropdown -->
+        <nav class="navbar navbar-expand-md xp-navbar" aria-label="Main site navigation">
+            <div class="container">
+                <!-- Inline Brand Logo (Displayed in Option B: Unified Luna Bar; returns to Home) -->
+                <a href="index.html" class="navbar-brand-inline" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Portfolio</span>
+                    </span>
+                </a>
+
+                <!-- Mobile Responsive Hamburger Button (Bootstrap automatic collapse) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#xpMainNav" aria-controls="xpMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="xpMainNav">
+                    <ul class="navbar-nav ms-auto me-md-auto mb-2 mb-md-0 align-items-md-center">
+                        <li class="nav-item">
+                            <a class="nav-link xp-home-btn" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html" aria-current="page">About Me</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="portfolio.html" id="portfolioDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Portfolio
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="portfolioDropdown">
+                                <li><a class="dropdown-item" href="portfolio.html">Portfolio Hub</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="network-labs.html">Network Labs</a></li>
+                                <li><a class="dropdown-item" href="roblox-projects.html">Roblox Projects</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="experience.html">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Page Content -->
+    <main class="container">
+        <!-- XP Explorer Address Bar -->
+        <div class="xp-address-bar" aria-label="Breadcrumb">
+            <span class="xp-address-label">Address:</span>
+            <span class="xp-address-path"><a href="index.html">Home</a> &raquo; About Me</span>
+        </div>
+
+        <div class="row g-4">
+            <!-- Left 8-Column Main Content Window -->
+            <section class="col-lg-8">
+                <div class="xp-window">
+                    <div class="xp-window-bar">
+                        <h1 class="xp-window-title">About Me: Background &amp; Tech Journey</h1>
+                        <div class="xp-win-controls" aria-hidden="true">
+                            <span class="xp-ctrl">_</span>
+                            <span class="xp-ctrl">&#9633;</span>
+                            <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                        </div>
+                    </div>
+                    <div class="xp-window-body">
+                        <!-- Main Block with CSS-Floated Image & Text Wrap -->
+                        <div class="xp-pane xp-float-container mb-3">
+                            <h2 class="h4">Curiosity for How Systems Communicate</h2>
+                            <img src="images/about-profile.svg" alt="Retro Windows XP user profile card for Emmanuel Sanni, NJIT IT and Networking student" class="img-fluid xp-float-img">
+                            <p>My journey into tech began with a deep curiosity for how systems communicate, from packets traversing switches and routers to hundreds of players interacting smoothly inside a live game server. As a STEM educator for Orange Public Schools, I found my passion in breaking down complex technical concepts, whether coaching a competitive middle school robotics team or teaching K-7 programming fundamentals. Today, I am channeling that same problem-solving mindset into IT infrastructure, systems administration, and network engineering at the New Jersey Institute of Technology (NJIT).</p>
+                            <p class="mb-0">Before transferring to NJIT, I earned my Associate of Science in Computer Science from Hudson County Community College, graduating Magna Cum Laude with four consecutive Dean's List honors. Whether I am configuring virtualized Red Hat Enterprise Linux servers, validating OSPF convergence in EVE-NG, or designing RPG game architectures, I focus on clarity, security, and maintainability.</p>
+                        </div>
+
+                        <!-- Secondary Content Block with Bulleted List -->
+                        <div class="xp-pane mb-3">
+                            <h2 class="h4">Core Values &amp; Campus Involvement</h2>
+                            <p>Staying connected to technical communities keeps my skills sharp and reinforces teamwork across disciplines:</p>
+                            <ul class="mb-0">
+                                <li><strong>National Society of Black Engineers (NSBE):</strong> Collaborating with peers on career readiness, technical workshops, and leadership initiatives at NJIT.</li>
+                                <li><strong>Association for Computing Machinery (ACM):</strong> Exploring software engineering practices, distributed systems, and competitive problem solving.</li>
+                                <li><strong>National Association of Black Accountants (NABA):</strong> Bridging technical infrastructure decisions with real-world business operations and risk awareness.</li>
+                                <li><strong>STEM Mentorship &amp; Robotics Coaching:</strong> Guided a grades 5-7 robotics team to a <strong>3rd-place finish</strong> in a competitive tournament through modular programming and hardware assembly.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Dual Detail Blocks (Matches P3 Wireframe) -->
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="xp-detail-card">
+                                    <h3>Technical Interests</h3>
+                                    <ul class="mb-0 small">
+                                        <li>Enterprise routing, switching &amp; segmentation</li>
+                                        <li>Linux hardening (SELinux &amp; POSIX ACLs)</li>
+                                        <li>Cloud networking on AWS Core Services</li>
+                                        <li>High-concurrency server security &amp; anti-cheat</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="xp-detail-card">
+                                    <h3>Outside the Terminal</h3>
+                                    <ul class="mb-0 small">
+                                        <li>Designing RPG mechanics and custom animations</li>
+                                        <li>Experimenting with home lab virtualization</li>
+                                        <li>Retro computing UI design (Windows XP era)</li>
+                                        <li>Teaching foundational coding to young learners</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right 4-Column XP Explorer Sidebar -->
+            <aside class="col-lg-4">
+                <div class="xp-sidebar-shell">
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Profile Snapshot</div>
+                        <div class="xp-task-body">
+                            <p class="mb-2"><strong>Name:</strong> Emmanuel Sanni</p>
+                            <p class="mb-2"><strong>Location:</strong> Newark, NJ</p>
+                            <p class="mb-2"><strong>University:</strong> NJIT (Class of 2027)</p>
+                            <p class="mb-0"><strong>Focus:</strong> Networking, Security &amp; Systems Administration</p>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Honors &amp; Organizations</div>
+                        <div class="xp-task-body">
+                            <ul>
+                                <li>Magna Cum Laude (HCCC)</li>
+                                <li>4&times; Dean's List Honoree</li>
+                                <li>Phi Theta Kappa (PTK)</li>
+                                <li>NSLS, STEM &amp; Cybersecurity Clubs</li>
+                                <li>NSBE, ACM &amp; NABA at NJIT</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Next Steps</div>
+                        <div class="xp-task-body">
+                            <p class="mb-3">Want to see how this background translates into hands-on engineering work?</p>
+                            <div class="d-grid gap-2">
+                                <a href="portfolio.html" class="btn btn-xp-primary">Explore Project Portfolio</a>
+                                <a href="contact.html" class="btn btn-xp">Get in Touch</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Full-Width Windows XP Taskbar Footer -->
+    <footer class="xp-taskbar-footer mt-auto">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div class="text-center text-md-start">
+                <span>&copy; 2026 Emmanuel Sanni. All Rights Reserved.</span>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#termsModal" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Service</a>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#privacyModal" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy Statement</a>
+            </div>
+            <div class="xp-systray">
+                IS 117-001 • Fall 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- XP Dialog Modal: Terms of Service -->
+    <div class="modal fade xp-modal" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="termsModalLabel">Terms of Service: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This digital portfolio website is created and maintained by Emmanuel Sanni for academic and professional presentation purposes as part of IS 117 at the New Jersey Institute of Technology (NJIT).</p>
+                    <p class="mb-0">All original text, project write-ups, and custom graphics on this site are owned by Emmanuel Sanni. You may view and reference this material for recruiting, networking, or educational evaluation, but commercial redistribution without written permission is prohibited.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- XP Dialog Modal: Privacy Statement -->
+    <div class="modal fade xp-modal" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="privacyModalLabel">Privacy Statement: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This static portfolio website hosted on GitHub Pages does not use tracking cookies, third-party analytics scripts, or advertising trackers.</p>
+                    <p class="mb-0">The Contact Form on the Contact page is provided as a front-end demonstration and does not store or transmit submitted personal data to a database. To reach Emmanuel Sanni directly, please use the email address or LinkedIn link listed on the Contact page.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>

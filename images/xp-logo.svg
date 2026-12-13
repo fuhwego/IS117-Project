@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Emmanuel Sanni XP Portfolio Logo">
+  <defs>
+    <linearGradient id="tl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF784E"/>
+      <stop offset="100%" stop-color="#D93014"/>
+    </linearGradient>
+    <linearGradient id="tr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9BE346"/>
+      <stop offset="100%" stop-color="#48A31B"/>
+    </linearGradient>
+    <linearGradient id="bl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4FB6FF"/>
+      <stop offset="100%" stop-color="#0B62D6"/>
+    </linearGradient>
+    <linearGradient id="br" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE052"/>
+      <stop offset="100%" stop-color="#E6A400"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0B3B8C" stroke="#FFFFFF" stroke-width="2.5"/>
+  <!-- Four waving XP-inspired glossy panes -->
+  <path d="M12 15 Q21 11 30 15 L28 30 Q20 27 10 30 Z" fill="url(#tl)" stroke="#FFFFFF" stroke-width="1"/>
+  <path d="M34 16 Q43 20 53 16 L51 31 Q42 34 32 31 Z" fill="url(#tr)" stroke="#FFFFFF" stroke-width="1"/>
+  <path d="M10 34 Q19 31 28 34 L26 49 Q18 46 8 49 Z" fill="url(#bl)" stroke="#FFFFFF" stroke-width="1"/>
+  <path d="M32 35 Q41 39 51 35 L49 50 Q40 53 30 50 Z" fill="url(#br)" stroke="#FFFFFF" stroke-width="1"/>
+  <!-- Monogram badge -->
+  <circle cx="32" cy="32" r="11" fill="#003B99" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="32" y="36.5" text-anchor="middle" font-family="Trebuchet MS, Tahoma, sans-serif" font-weight="bold" font-size="12" fill="#FFFFFF">ES</text>
+  <rect x="4" y="4" width="56" height="26" rx="10" fill="url(#gloss)"/>
+</svg>

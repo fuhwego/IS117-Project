@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" width="480" height="250">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B93FF"/>
+      <stop offset="15%" stop-color="#0A61E8"/>
+      <stop offset="85%" stop-color="#0054E3"/>
+      <stop offset="100%" stop-color="#003DB3"/>
+    </linearGradient>
+    <linearGradient id="bgGrid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAF3FF"/>
+      <stop offset="100%" stop-color="#D6E6FB"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="250" fill="url(#bgGrid)"/>
+  <!-- Outer XP Window -->
+  <rect x="24" y="20" width="432" height="210" rx="8" fill="#ECE9D8" stroke="#0054E3" stroke-width="3"/>
+  <path d="M24 28 Q24 20 32 20 L448 20 Q456 20 456 28 L456 54 L24 54 Z" fill="url(#tb)"/>
+  <text x="42" y="42" font-family="Trebuchet MS, Tahoma, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">C:\Portfolio\Projects</text>
+  <!-- XP Window Buttons -->
+  <rect x="384" y="27" width="18" height="18" rx="3" fill="#2A72E8" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="388" y1="40" x2="398" y2="40" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="406" y="27" width="18" height="18" rx="3" fill="#2A72E8" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="410" y="31" width="10" height="10" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <rect x="428" y="27" width="18" height="18" rx="3" fill="#E04B30" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="432" y1="31" x2="442" y2="41" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="442" y1="31" x2="432" y2="41" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Inner White Canvas -->
+  <rect x="36" y="64" width="408" height="154" fill="#FFFFFF" stroke="#ACA899" stroke-width="1.5"/>
+  
+    <rect x="64" y="88" width="150" height="106" rx="6" fill="#FDE68A" stroke="#B45309" stroke-width="2"/>
+    <path d="M64 100 L64 84 Q64 78 70 78 L122 78 L134 90 L208 90 Q214 90 214 96 L214 100 Z" fill="#F59E0B" stroke="#B45309" stroke-width="1.5"/>
+    <text x="139" y="138" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="14" font-weight="bold" fill="#78350F">Network Labs</text>
+    <text x="139" y="162" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="11" fill="#78350F">Cisco IOS • RHEL</text>
+
+    <rect x="266" y="88" width="150" height="106" rx="6" fill="#BFDBFE" stroke="#1D4ED8" stroke-width="2"/>
+    <path d="M266 100 L266 84 Q266 78 272 78 L324 78 L336 90 L410 90 Q416 90 416 96 L416 100 Z" fill="#3B82F6" stroke="#1D4ED8" stroke-width="1.5"/>
+    <text x="341" y="138" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">Roblox RPGs</text>
+    <text x="341" y="162" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="11" fill="#1E3A8A">Anti-Cheat • Luau</text>
+    
+</svg>

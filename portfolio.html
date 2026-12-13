@@ -1,0 +1,254 @@
+<!-- DEVELOPER: Emmanuel Sanni, IS117-001, Fall 2026 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Project Portfolio Hub for Emmanuel Sanni: routing to IT & Network Labs and Roblox RPG Systems Architecture projects.">
+    <title>Project Portfolio Hub | Emmanuel Sanni: Personal Digital Portfolio</title>
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Custom Windows XP Theme Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+    <!-- Site Header & Shared Bootstrap Navigation Bar -->
+    <header class="xp-site-header">
+        <!-- Top XP Luna Window Bar (Displayed in Option A: Explorer Toolbar) -->
+        <div class="xp-top-titlebar">
+            <div class="container d-flex align-items-center justify-content-between">
+                <a href="index.html" class="xp-brand-link" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni: Personal Digital Portfolio</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Student • New Jersey Institute of Technology</span>
+                    </span>
+                </a>
+                <div class="xp-win-controls" aria-hidden="true">
+                    <span class="xp-ctrl">_</span>
+                    <span class="xp-ctrl">&#9633;</span>
+                    <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Responsive Navigation Bar with 2-Tier Dropdown -->
+        <nav class="navbar navbar-expand-md xp-navbar" aria-label="Main site navigation">
+            <div class="container">
+                <!-- Inline Brand Logo (Displayed in Option B: Unified Luna Bar; returns to Home) -->
+                <a href="index.html" class="navbar-brand-inline" title="Return to Home Page">
+                    <img src="images/xp-logo.svg" alt="Emmanuel Sanni Portfolio Logo" class="xp-logo-img">
+                    <span>
+                        <span class="xp-brand-title">Emmanuel Sanni</span>
+                        <span class="xp-brand-sub">IT &amp; Networking Portfolio</span>
+                    </span>
+                </a>
+
+                <!-- Mobile Responsive Hamburger Button (Bootstrap automatic collapse) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#xpMainNav" aria-controls="xpMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="xpMainNav">
+                    <ul class="navbar-nav ms-auto me-md-auto mb-2 mb-md-0 align-items-md-center">
+                        <li class="nav-item">
+                            <a class="nav-link xp-home-btn" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Me</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="portfolio.html" id="portfolioDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Portfolio
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="portfolioDropdown">
+                                <li><a class="dropdown-item active" href="portfolio.html">Portfolio Hub</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="network-labs.html">Network Labs</a></li>
+                                <li><a class="dropdown-item" href="roblox-projects.html">Roblox Projects</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="experience.html">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Page Content -->
+    <main class="container">
+        <!-- XP Explorer Address Bar -->
+        <div class="xp-address-bar" aria-label="Breadcrumb">
+            <span class="xp-address-label">Address:</span>
+            <span class="xp-address-path"><a href="index.html">Home</a> &raquo; Portfolio Hub</span>
+        </div>
+
+        <div class="row g-4">
+            <!-- Left 8-Column Main Content Window -->
+            <section class="col-lg-8">
+                <div class="xp-window">
+                    <div class="xp-window-bar">
+                        <h1 class="xp-window-title">Project Portfolio Hub: Technical Work &amp; Methodology</h1>
+                        <div class="xp-win-controls" aria-hidden="true">
+                            <span class="xp-ctrl">_</span>
+                            <span class="xp-ctrl">&#9633;</span>
+                            <span class="xp-ctrl xp-ctrl-close">&times;</span>
+                        </div>
+                    </div>
+                    <div class="xp-window-body">
+                        <!-- Main Block with CSS-Floated Image -->
+                        <div class="xp-pane xp-float-container mb-3">
+                            <h2 class="h4">Engineering in Action</h2>
+                            <img src="images/portfolio-hub.svg" alt="Retro Windows XP Agile Trello sprint board summarizing network lab design, anti-cheat hardening, and live deployment milestones" class="img-fluid xp-float-img">
+                            <p>A resume can only tell you so much; seeing the work in action tells the rest. This portfolio houses my hands-on technical projects, showcasing my approach to network design, Linux systems administration, and full-cycle game systems programming. I utilize Agile methodologies, including Trello sprint management and reproducible lab documentation, to keep my deployments structured and reliable. Select a specialized category below or from the Portfolio dropdown menu to inspect my network labs and custom Roblox RPG systems in detail.</p>
+                            <p class="mb-0">Across both enterprise infrastructure and interactive backend development, I prioritize the same three fundamentals: defensive validation at every boundary, clear performance telemetry, and clean modular architecture that other engineers can audit quickly.</p>
+                        </div>
+
+                        <!-- Secondary Block: Project Principles List -->
+                        <div class="xp-pane mb-3">
+                            <h2 class="h4">Overarching Engineering Decisions</h2>
+                            <ul class="mb-0">
+                                <li><strong>Defense in Depth:</strong> Applying ACLs, SELinux policies, and POSIX permissions in enterprise labs, and server-side packet validation with rate limiting in multiplayer RPG backends.</li>
+                                <li><strong>Reproducible Environments:</strong> Documenting Cisco IOS configurations, EVE-NG topologies, and Bash provisioning scripts so environments can be rebuilt cleanly from scratch.</li>
+                                <li><strong>Agile Sprint Execution:</strong> Managing feature milestones, bug triage, and live release cycles with Trello boards and Git version control.</li>
+                                <li><strong>Real-Time Diagnostics:</strong> Leveraging Wireshark, <code>traceroute</code>, <code>ss</code>, Linux audit logs, and Discord HTTP webhooks to spot bottlenecks and anomalies early.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Dual Category Routing Blocks -->
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="xp-detail-card d-flex flex-column">
+                                    <h3>1. IT &amp; Network Labs</h3>
+                                    <p class="small">Multi-VLAN Cisco IOS &amp; EVE-NG enterprise simulations paired with a virtualized RHEL administration and Bash automation lab.</p>
+                                    <div class="mb-3">
+                                        <span class="xp-badge">Cisco IOS</span>
+                                        <span class="xp-badge">EVE-NG</span>
+                                        <span class="xp-badge">OSPF / ACLs</span>
+                                        <span class="xp-badge">RHEL / LVM</span>
+                                    </div>
+                                    <a href="network-labs.html" class="btn btn-xp-primary mt-auto">Open Network Labs &raquo;</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="xp-detail-card d-flex flex-column">
+                                    <h3>2. Roblox RPG Projects</h3>
+                                    <p class="small">End-to-end RPG development spanning anti-cheat backends, rate-limiting algorithms, Discord webhook telemetry, game design, and animations.</p>
+                                    <div class="mb-3">
+                                        <span class="xp-badge">Luau</span>
+                                        <span class="xp-badge">Anti-Cheat</span>
+                                        <span class="xp-badge">Animations</span>
+                                        <span class="xp-badge">Top 500</span>
+                                    </div>
+                                    <a href="roblox-projects.html" class="btn btn-xp-primary mt-auto">Open Roblox Projects &raquo;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right 4-Column XP Explorer Sidebar -->
+            <aside class="col-lg-4">
+                <div class="xp-sidebar-shell">
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Portfolio Folders</div>
+                        <div class="xp-task-body">
+                            <ul>
+                                <li><a href="network-labs.html"><strong>Network Labs:</strong></a> Cisco IOS, EVE-NG &amp; RHEL</li>
+                                <li><a href="roblox-projects.html"><strong>Roblox Projects:</strong></a> RPG Backend, Anti-Cheat &amp; Animations</li>
+                                <li><a href="experience.html"><strong>Experience:</strong></a> Resume &amp; Certifications</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Core Tools Used</div>
+                        <div class="xp-task-body">
+                            <ul>
+                                <li>EVE-NG, VMware Workstation Pro, KVM &amp; VirtualBox</li>
+                                <li>Wireshark, Linux CLI, Bash, Python &amp; SQL</li>
+                                <li>Roblox Studio (Luau), Trello &amp; Git / GitHub</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="xp-task-box">
+                        <div class="xp-task-header">Source Code &amp; Repos</div>
+                        <div class="xp-task-body">
+                            <p class="mb-3">Explore my public coursework and repositories directly on GitHub.</p>
+                            <div class="d-grid">
+                                <a href="https://github.com/fuhwego" target="_blank" rel="noopener noreferrer" class="btn btn-xp">Visit GitHub Profile &nearr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Full-Width Windows XP Taskbar Footer -->
+    <footer class="xp-taskbar-footer mt-auto">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div class="text-center text-md-start">
+                <span>&copy; 2026 Emmanuel Sanni. All Rights Reserved.</span>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#termsModal" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Service</a>
+                <span class="mx-2" aria-hidden="true">|</span>
+                <a href="#privacyModal" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy Statement</a>
+            </div>
+            <div class="xp-systray">
+                IS 117-001 • Fall 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- XP Dialog Modal: Terms of Service -->
+    <div class="modal fade xp-modal" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="termsModalLabel">Terms of Service: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This digital portfolio website is created and maintained by Emmanuel Sanni for academic and professional presentation purposes as part of IS 117 at the New Jersey Institute of Technology (NJIT).</p>
+                    <p class="mb-0">All original text, project write-ups, and custom graphics on this site are owned by Emmanuel Sanni. You may view and reference this material for recruiting, networking, or educational evaluation, but commercial redistribution without written permission is prohibited.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- XP Dialog Modal: Privacy Statement -->
+    <div class="modal fade xp-modal" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="privacyModalLabel">Privacy Statement: Notice</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This static portfolio website hosted on GitHub Pages does not use tracking cookies, third-party analytics scripts, or advertising trackers.</p>
+                    <p class="mb-0">The Contact Form on the Contact page is provided as a front-end demonstration and does not store or transmit submitted personal data to a database. To reach Emmanuel Sanni directly, please use the email address or LinkedIn link listed on the Contact page.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-xp" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>

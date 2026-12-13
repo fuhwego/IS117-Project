@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B93FF"/>
+      <stop offset="15%" stop-color="#0A61E8"/>
+      <stop offset="85%" stop-color="#0054E3"/>
+      <stop offset="100%" stop-color="#003DB3"/>
+    </linearGradient>
+    <linearGradient id="bgGrid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAF3FF"/>
+      <stop offset="100%" stop-color="#D6E6FB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#bgGrid)"/>
+  <!-- Outer XP Window -->
+  <rect x="24" y="20" width="752" height="400" rx="8" fill="#ECE9D8" stroke="#0054E3" stroke-width="3"/>
+  <path d="M24 28 Q24 20 32 20 L768 20 Q776 20 776 28 L776 54 L24 54 Z" fill="url(#tb)"/>
+  <text x="42" y="42" font-family="Trebuchet MS, Tahoma, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Command Prompt: RHEL 9 Administration &amp; Bash Automation Lab</text>
+  <!-- XP Window Buttons -->
+  <rect x="704" y="27" width="18" height="18" rx="3" fill="#2A72E8" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="708" y1="40" x2="718" y2="40" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="726" y="27" width="18" height="18" rx="3" fill="#2A72E8" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="730" y="31" width="10" height="10" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <rect x="748" y="27" width="18" height="18" rx="3" fill="#E04B30" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="752" y1="31" x2="762" y2="41" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="762" y1="31" x2="752" y2="41" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Inner White Canvas -->
+  <rect x="36" y="64" width="728" height="344" fill="#FFFFFF" stroke="#ACA899" stroke-width="1.5"/>
+  
+    <rect x="58" y="84" width="440" height="282" rx="4" fill="#0F172A" stroke="#7F9DB9" stroke-width="2"/>
+    <text x="76" y="114" font-family="Courier New, monospace" font-size="13" fill="#4ADE80">[esanni@rhel-lab01 ~]$ sudo lvextend -L +5G /dev/vg_data/lv_logs</text>
+    <text x="76" y="138" font-family="Courier New, monospace" font-size="13" fill="#E2E8F0">  Logical volume vg_data/lv_logs successfully resized.</text>
+    <text x="76" y="170" font-family="Courier New, monospace" font-size="13" fill="#4ADE80">[esanni@rhel-lab01 ~]$ getenforce</text>
+    <text x="76" y="194" font-family="Courier New, monospace" font-size="13" fill="#60A5FA">  Enforcing  (SELinux policies verified)</text>
+    <text x="76" y="226" font-family="Courier New, monospace" font-size="13" fill="#4ADE80">[esanni@rhel-lab01 ~]$ setfacl -m g:netops:rwx /srv/configs</text>
+    <text x="76" y="250" font-family="Courier New, monospace" font-size="13" fill="#E2E8F0">  POSIX ACL applied for role-based access control.</text>
+    <text x="76" y="282" font-family="Courier New, monospace" font-size="13" fill="#4ADE80">[esanni@rhel-lab01 ~]$ ./audit_system_health.sh</text>
+    <text x="76" y="306" font-family="Courier New, monospace" font-size="13" fill="#FACC15">  [OK] Log rotation | [OK] User provisioning | [OK] Uptime 99.98%</text>
+    <text x="76" y="340" font-family="Courier New, monospace" font-size="13" fill="#4ADE80">[esanni@rhel-lab01 ~]$ _</text>
+
+    <!-- Right XP System Properties Card -->
+    <rect x="518" y="84" width="224" height="282" rx="5" fill="#ECE9D8" stroke="#0054E3" stroke-width="2"/>
+    <rect x="518" y="84" width="224" height="30" rx="4" fill="#215DC6"/>
+    <text x="532" y="104" font-family="Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">Certs &amp; Core Stack</text>
+    <text x="534" y="138" font-family="Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#003C74">Target Certifications:</text>
+    <text x="534" y="162" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Cisco CCNA (200-301)</text>
+    <text x="534" y="184" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Red Hat RHCSA (EX200)</text>
+    <text x="534" y="206" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- AWS SAA-C03</text>
+    <line x1="534" y1="226" x2="726" y2="226" stroke="#ACA899" stroke-width="1"/>
+    <text x="534" y="250" font-family="Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#003C74">Virtualization &amp; OS:</text>
+    <text x="534" y="274" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- RHEL / Ubuntu Server</text>
+    <text x="534" y="296" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- VMware Pro &amp; KVM</text>
+    <text x="534" y="318" font-family="Tahoma, sans-serif" font-size="12" fill="#1A1A1A">- Bash, Python &amp; SQL</text>
+    <text x="534" y="346" font-family="Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#2D8322">NJIT BS IT • Newark, NJ</text>
+    
+</svg>
